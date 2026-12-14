@@ -6,9 +6,17 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 
+[![Acessar TASKROM](https://img.shields.io/badge/Acessar-TASKROM%20Online-00E676?logo=streamlit&logoColor=white)](https://taskrom.streamlit.app/) ![Versão](https://img.shields.io/badge/Versão-1.0.0-FF8800)
+
+## Experimente online
+
+**[Acessar o TASKROM no Streamlit Community Cloud](https://taskrom.streamlit.app/)**
+
+A versão online é uma demonstração pública. Utilize somente dados fictícios: os registros podem ser compartilhados entre visitantes e não há garantia de persistência permanente.
+
 ## Sobre o projeto
 
-TASKROM é uma aplicação local de gerenciamento de tarefas e análise de produtividade pessoal, com interface inspirada em consoles retrô. O projeto transforma registros cotidianos de atividades em indicadores que permitem acompanhar a execução do planejamento e a distribuição do tempo.
+TASKROM é uma aplicação de gerenciamento de tarefas e análise de produtividade pessoal, com interface inspirada em consoles retrô. O projeto transforma registros cotidianos de atividades em indicadores que permitem acompanhar a execução do planejamento e a distribuição do tempo.
 
 Desenvolvido como projeto de portfólio em Ciência de Dados e desenvolvimento de software, integra persistência relacional, regras de negócio, consultas SQL, transformação de dados, visualização interativa e exportação de relatórios.
 
@@ -42,7 +50,7 @@ O painel apresenta ainda tempo por categoria, evolução diária e conclusão po
 |---|---|
 | Python | Regras de negócio e integração |
 | SQLite / SQL | Persistência, integridade e consultas analíticas |
-| Streamlit | Interface web local |
+| Streamlit | Interface web local e online |
 | Pandas | Agregações, indicadores e exportação |
 | Plotly | Visualizações interativas |
 | OpenPyXL | Relatórios Excel |
@@ -79,12 +87,12 @@ Consulte a [documentação técnica](DOCUMENTACAO.md) para detalhes da modelagem
 
 ## Validação e limitações
 
-As funcionalidades foram verificadas durante o desenvolvimento e em um checklist manual de integração com 20 itens, incluindo persistência, replicação, controle de tempo e exportação. Esses testes não equivalem a uma auditoria de segurança ou de desempenho.
+As funcionalidades foram verificadas durante o desenvolvimento e em um checklist manual de integração com 20 itens, incluindo persistência, replicação, controle de tempo e exportação. Após o deploy no Streamlit Community Cloud, outros 13 itens de validação manual foram aprovados, incluindo controle de tempo, replicação, indicadores e exportação. Esses testes não equivalem a uma auditoria de segurança ou de desempenho.
 
 A aplicação foi concebida para uso local individual. Não inclui autenticação multiusuário nem garantia de persistência em hospedagens com disco efêmero. Os dados pessoais e o banco de uso real não devem ser publicados no repositório.
 
 ## Próximos passos
 
-- Publicação do código e documentação no GitHub.
-- Versão demonstrativa online com dados fictícios.
+- Preparação de dados fictícios para demonstração dos indicadores.
+- Criação da release oficial v1.0.0 no GitHub.
 - Ampliação da cobertura de testes automatizados.
