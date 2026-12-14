@@ -1,0 +1,44 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Bancos de dados pessoais
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite*
+
+# Relatórios exportados
+exports/*
+!exports/.gitkeep
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+
+# Configurações locais
+.vscode/
+.idea/
+
+# Credenciais e informações sensíveis
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+# Arquivos editaveis de design
+*.psd
