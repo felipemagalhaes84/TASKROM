@@ -7,7 +7,8 @@ from pathlib import Path
 from modules.ajustes_tempo import inicializar_ajustes, ajustes_lista, ajustar_total
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
-from modules.database import initialize_database
+from modules.database import initialize_database, DEMO_MODE
+from modules.demo import gerar_demo
 from modules.listas import criar_lista, consultar_lista, encerrar_lista, encerrar_listas_antigas
 from modules.tarefas import criar_tarefa, consultar_tarefas, atualizar_tarefa, atualizar_status, excluir_tarefa
 from modules.registros_tempo import (iniciar_cronometro, finalizar_cronometro, registrar_tempo_manual, consultar_registros_tempo, atualizar_registro_tempo, excluir_registro_tempo)
@@ -74,8 +75,10 @@ h1,h2,h3,p,label,[data-testid="stMetricValue"],[data-testid="stMetricLabel"] {fo
 
 initialize_database()
 inicializar_ajustes()
-encerrar_listas_antigas()
 hoje = datetime.now(FUSO).date()
+if DEMO_MODE:
+    gerar_demo(hoje)
+encerrar_listas_antigas()
 
 def duracao(segundos):
     h, resto = divmod(int(segundos), 3600)
@@ -99,6 +102,8 @@ st.markdown(f'''<div class="taskrom-header">
         <div class="taskrom-status"><span class="online-led"></span>SYSTEM ONLINE - Daily Missions</div>
     </div>
 </div>''', unsafe_allow_html=True)
+if DEMO_MODE:
+    st.caption('DEMO PÚBLICA — dados fictícios e compartilhados. Não insira dados pessoais.')
 pagina = st.radio('Navegação', ['MISSÕES DIÁRIAS', 'TASKROM ANALYTICS'], horizontal=True, label_visibility='collapsed')
 if pagina == 'TASKROM ANALYTICS':
     from modules.painel_analytics import mostrar_analytics

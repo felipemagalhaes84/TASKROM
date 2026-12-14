@@ -1,13 +1,15 @@
 
 from pathlib import Path
 import sqlite3
+import os
 
 
 # Caminho principal do projeto
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Local onde o banco será armazenado
-DB_PATH = BASE_DIR / "database" / "todolist.db"
+DEMO_MODE = os.getenv("TASKROM_DEMO", "").strip().lower() == "true"
+DB_PATH = BASE_DIR / "database" / ("todolist_demo.db" if DEMO_MODE else "todolist.db")
 
 
 def get_connection():
